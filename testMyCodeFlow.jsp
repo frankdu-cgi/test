@@ -15,3 +15,9 @@
             <c:out value="${application.flppApplSubmissionMethod.submissionMethodName}"/>
       </span>
    </div>
+   var isViewMode = (
+   $('#application_generic_bpm_template_perspectiveName') &&
+   $('#app_basic_task_collection_taskName') &&
+   $('#application_generic_bpm_template_perspectiveName').val() == 'taskcollection' &&
+   $('#app_basic_task_collection_taskName').val() == 'QC Application Review'
+   );
